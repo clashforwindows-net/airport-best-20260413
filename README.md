@@ -319,6 +319,7 @@ A：用订阅管理工具合并，主用 + 备用分散风险。
 - **Clash 教程**：https://clashhub.net
 - **用户社区**：https://bbs.clashhub.net
 - **客户端下载**：https://clash-for-windows.net
+- **VPSVIP 官网**：https://vpsvip.net（VPS 推荐）
 
 ---
 
